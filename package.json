@@ -1,0 +1,22 @@
+{
+  "name": "stockroom",
+  "version": "0.4.2",
+  "private": true,
+  "description": "Inventory for a small warehouse. Items, movements, stock takes.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "stockroom": "node src/cli/main.ts",
+    "serve": "node src/server/main.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
