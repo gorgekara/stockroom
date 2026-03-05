@@ -1,0 +1,51 @@
+import { describe, it, expect, beforeEach } from "vitest";
+import { record, pick, resetIds } from "../src/domain/movements.ts";
+import { ValidationError } from "../src/domain/items.ts";
+import { storeWithItems } from "./helpers/store.ts";
+
+beforeEach(resetIds);
+
+const ref = { reference: "PO-1001", at: "2026-03-04T09:12:00+13:00" };
+
+describe("record", () => {
+  it("stores a receipt as a positive quantity", () => {
+    const store = storeWithItems();
+    expect(record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 500, ...ref }).quantity).toBe(500);
+  });
+
+  it("stores a pick as a negative quantity", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 500, ...ref });
+    expect(record(store, { sku: "BOLT-M8", kind: "pick", quantity: 20, ...ref }).quantity).toBe(-20);
+  });
+
+  it("falls back to the item's cost when none is given", () => {
+    const store = storeWithItems();
+    expect(record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 10, ...ref }).unitCost).toBe(42);
+  });
+
+  it("keeps the cost it was given", () => {
+    const store = storeWithItems();
+    const m = record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 10, unitCost: 39, ...ref });
+    expect(m.unitCost).toBe(39);
+  });
+
+  it("builds an id from the date and a counter", () => {
+    const store = storeWithItems();
+    expect(record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 1, ...ref }).id)
+      .toBe("MV-20260304-0001");
+  });
+
+  it("refuses an unknown sku", () => {
+    const store = storeWithItems();
+    expect(() => record(store, { sku: "NOPE", kind: "receipt", quantity: 1, ...ref }))
+      .toThrow(ValidationError);
+  });
+
+  it("refuses a quantity of zero", () => {
+    const store = storeWithItems();
+    expect(() => record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 0, ...ref }))
+      .toThrow(/greater than zero/);
+  });
+});
+
