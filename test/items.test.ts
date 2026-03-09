@@ -56,3 +56,15 @@ describe("createItem", () => {
   });
 });
 
+describe("discontinue", () => {
+  it("flags the item", () => {
+    const store = storeWithItems();
+    expect(discontinue(store, "BOLT-M8").discontinued).toBe(true);
+  });
+
+  it("complains about an unknown sku", () => {
+    const store = storeWithItems();
+    expect(() => discontinue(store, "NOPE")).toThrow(/no such sku/);
+  });
+});
+
