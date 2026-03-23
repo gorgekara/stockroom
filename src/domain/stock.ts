@@ -75,3 +75,16 @@ export function levels(store: JsonStore, asOf?: string): Level[] {
     })
     .sort((a, b) => a.sku.localeCompare(b.sku));
 }
+
+/** Skus at or below their reorder level, worst first. */
+export function belowReorder(store: JsonStore): Level[] {
+  const byLevel = new Map(levels(store).map((l) => [l.sku, l]));
+
+  return store
+    .items()
+    .filter((item) => !item.discontinued)
+    .map((item) => ({ item, level: byLevel.get(item.sku)! }))
+    .filter(({ item, level }) => level.onHand <= item.reorderLevel)
+    .sort((a, b) => a.level.onHand - b.level.onHand)
+    .map(({ level }) => level);
+}

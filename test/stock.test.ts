@@ -61,3 +61,42 @@ describe("averageCost", () => {
   });
 });
 
+describe("levels", () => {
+  it("returns a row per item, in sku order", () => {
+    expect(levels(storeWithItems()).map((l) => l.sku)).toEqual(["BOLT-M8", "ROPE-12"]);
+  });
+
+  it("carries the balance and the average cost", () => {
+    const store = storeWithItems();
+    record(store, { sku: "ROPE-12", kind: "receipt", quantity: 200, unitCost: 300, at: at("3-04"), reference: "PO-1" });
+    const rope = levels(store).find((l) => l.sku === "ROPE-12")!;
+    expect(rope).toMatchObject({ onHand: 200, averageCost: 300 });
+  });
+});
+
+describe("belowReorder", () => {
+  it("includes a sku sitting on its reorder level", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 100, at: at("3-04"), reference: "PO-1" });
+    expect(belowReorder(store).map((l) => l.sku)).toContain("BOLT-M8");
+  });
+
+  it("excludes a sku above its reorder level", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 101, at: at("3-04"), reference: "PO-1" });
+    expect(belowReorder(store).map((l) => l.sku)).not.toContain("BOLT-M8");
+  });
+
+  it("leaves discontinued items out", () => {
+    const store = storeWithItems();
+    store.item("BOLT-M8")!.discontinued = true;
+    expect(belowReorder(store).map((l) => l.sku)).toEqual(["ROPE-12"]);
+  });
+
+  it("puts the worst shortfall first", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 90, at: at("3-04"), reference: "PO-1" });
+    record(store, { sku: "ROPE-12", kind: "receipt", quantity: 10, at: at("3-04"), reference: "PO-1" });
+    expect(belowReorder(store).map((l) => l.sku)).toEqual(["ROPE-12", "BOLT-M8"]);
+  });
+});
