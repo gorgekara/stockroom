@@ -31,8 +31,21 @@ export interface Movement {
   note?: string;
 }
 
+export interface StockTakeLine {
+  sku: string;
+  counted: number;
+}
+
+export interface StockTake {
+  id: string;
+  /** ISO 8601 with an offset. The moment the count was taken. */
+  at: string;
+  countedBy: string;
+  lines: StockTakeLine[];
+}
+
 export interface Database {
   items: Item[];
   movements: Movement[];
-  stockTakes: never[];
+  stockTakes: StockTake[];
 }

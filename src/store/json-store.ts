@@ -9,7 +9,7 @@
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
-import type { Database, Item, Movement } from "../types.ts";
+import type { Database, Item, Movement, StockTake } from "../types.ts";
 
 const EMPTY: Database = { items: [], movements: [], stockTakes: [] };
 
@@ -48,6 +48,10 @@ export class JsonStore {
     return this.db.movements.filter((m) => m.sku === sku);
   }
 
+  stockTakes(): StockTake[] {
+    return this.db.stockTakes;
+  }
+
   addItem(item: Item): void {
     if (this.item(item.sku)) {
       throw new StoreError(`sku ${item.sku} already exists`, this.file);
@@ -57,6 +61,10 @@ export class JsonStore {
 
   addMovement(movement: Movement): void {
     this.db.movements.push(movement);
+  }
+
+  addStockTake(take: StockTake): void {
+    this.db.stockTakes.push(take);
   }
 
   save(): void {
@@ -73,7 +81,7 @@ function load(file: string): Database {
   return {
     items: raw.items.map(readItem),
     movements: raw.movements.map(readMovement),
-    stockTakes: [],
+    stockTakes: raw.stockTakes ?? [],
   };
 }
 
@@ -83,10 +91,10 @@ function readItem(raw: any): Item {
     name: raw.name,
     unit: raw.unit,
     unitCost: raw.unitCost,
-    reorderLevel: raw.reorderLevel,
-    tags: raw.tags,
+    reorderLevel: raw.reorderLevel ?? 0,
+    tags: raw.tags ?? [],
     bin: raw.bin,
-    discontinued: raw.discontinued,
+    discontinued: raw.discontinued ?? false,
   };
 }
 
