@@ -1,5 +1,7 @@
 /**
  * Reports.
+ *
+ * All of them, in one file. It was two functions in March.
  */
 
 import type { Item, StockTake } from "../types.ts";
@@ -183,5 +185,48 @@ export function variance(store: JsonStore, takeId: string): VarianceResult {
     netVariance: withDrift.reduce((sum, r) => sum + r.variance, 0),
     netValue: withDrift.reduce((sum, r) => sum + r.valueAtRisk, 0),
   };
+}
+
+/* ------------------------------------------------------------------ */
+/* movement history                                                    */
+/* ------------------------------------------------------------------ */
+
+export interface HistoryRow {
+  id: string;
+  at: string;
+  day: string;
+  kind: string;
+  quantity: number;
+  balance: number;
+  reference: string;
+}
+
+/**
+ * Every movement for one sku, oldest first, with the running balance.
+ *
+ * Throws on an unknown sku. That is the oldest convention in the file.
+ */
+export function history(store: JsonStore, sku: string, page = 1): Page<HistoryRow> {
+  const config = loadConfig();
+  if (!store.item(sku)) throw new Error(`no such sku: ${sku}`);
+
+  let balance = 0;
+  const rows = store
+    .movementsFor(sku)
+    .sort(byTime)
+    .map((m) => {
+      balance += m.quantity;
+      return {
+        id: m.id,
+        at: m.at,
+        day: dayKey(m.at),
+        kind: m.kind,
+        quantity: m.quantity,
+        balance,
+        reference: m.reference,
+      };
+    });
+
+  return paginate(rows, page, config.pageSize);
 }
 
