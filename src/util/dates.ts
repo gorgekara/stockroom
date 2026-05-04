@@ -30,6 +30,12 @@ export function atOrBefore(iso: string, cutoff: string): boolean {
   return new Date(iso).getTime() <= new Date(cutoff).getTime();
 }
 
+/** Whole days between two timestamps, rounded down. Never negative. */
+export function daysBetween(from: string, to: string): number {
+  const ms = new Date(to).getTime() - new Date(from).getTime();
+  return Math.max(0, Math.floor(ms / 86_400_000));
+}
+
 /** Sorts oldest first. Stable on equal timestamps. */
 export function byTime<T extends { at: string }>(a: T, b: T): number {
   return new Date(a.at).getTime() - new Date(b.at).getTime();
