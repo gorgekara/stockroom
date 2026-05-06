@@ -116,3 +116,41 @@ describe("variance", () => {
   });
 });
 
+describe("history", () => {
+  it("runs the balance forward", () => {
+    expect(history(stocked(), "BOLT-M8").rows.map((r) => r.balance)).toEqual([400, 50]);
+  });
+
+  it("throws on an unknown sku", () => {
+    expect(() => history(stocked(), "GHOST")).toThrow(/no such sku/);
+  });
+});
+
+describe("ageing", () => {
+  it("buckets by how long since the last movement", () => {
+    const rows = ageing(stocked(), "2026-04-20T09:00:00+12:00");
+    expect(rows.find((r) => r.sku === "ROPE-12")!.bucket).toBe("31-90");
+  });
+
+  it("puts the stalest first", () => {
+    expect(ageing(stocked(), "2026-04-20T09:00:00+12:00")[0].sku).toBe("ROPE-12");
+  });
+});
+
+describe("toCsv", () => {
+  it("writes a header from the first row", () => {
+    expect(toCsv([{ sku: "A", qty: 1 }])).toBe("sku,qty\nA,1\n");
+  });
+
+  it("quotes a cell with a comma in it", () => {
+    expect(toCsv([{ name: "bolt, hex" }])).toBe('name\n"bolt, hex"\n');
+  });
+
+  it("doubles an embedded quote", () => {
+    expect(toCsv([{ name: 'the "good" rope' }])).toBe('name\n"the ""good"" rope"\n');
+  });
+
+  it("is empty for no rows", () => {
+    expect(toCsv([])).toBe("");
+  });
+});
