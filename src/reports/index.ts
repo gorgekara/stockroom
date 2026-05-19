@@ -268,3 +268,24 @@ export function ageing(store: JsonStore, asOf?: string): AgeingRow[] {
   return rows.sort((a, b) => b.daysSinceMovement - a.daysSinceMovement);
 }
 
+/* ------------------------------------------------------------------ */
+/* csv                                                                 */
+/* ------------------------------------------------------------------ */
+
+function escapeCell(value: unknown): string {
+  const text = value === null || value === undefined ? "" : String(value);
+  return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+export function toCsv(rows: Record<string, unknown>[]): string {
+  if (rows.length === 0) return "";
+  const headers = Object.keys(rows[0]);
+  const lines = [headers.join(",")];
+
+  for (const row of rows) {
+    lines.push(headers.map((h) => escapeCell(row[h])).join(","));
+  }
+
+  return lines.join("\n") + "\n";
+}
+
