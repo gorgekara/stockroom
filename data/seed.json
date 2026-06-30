@@ -1,0 +1,2611 @@
+{
+  "items": [
+    {
+      "sku": "BOLT-M8",
+      "name": "M8 hex bolt, 40mm",
+      "unit": "each",
+      "unitCost": 42,
+      "reorderLevel": 400,
+      "tags": [
+        "fasteners",
+        "steel"
+      ],
+      "bin": "A-04-2",
+      "discontinued": false
+    },
+    {
+      "sku": "BOLT-M10",
+      "name": "M10 hex bolt, 60mm",
+      "unit": "each",
+      "unitCost": 78,
+      "reorderLevel": 250,
+      "tags": [
+        "fasteners",
+        "steel"
+      ],
+      "bin": "A-04-3",
+      "discontinued": false
+    },
+    {
+      "sku": "NUT-M8",
+      "name": "M8 nylock nut",
+      "unit": "each",
+      "unitCost": 18,
+      "reorderLevel": 600,
+      "tags": [
+        "fasteners",
+        "steel"
+      ],
+      "bin": "A-05-1",
+      "discontinued": false
+    },
+    {
+      "sku": "WASH-M8",
+      "name": "M8 flat washer",
+      "unit": "each",
+      "unitCost": 6,
+      "reorderLevel": 900,
+      "tags": [
+        "fasteners"
+      ],
+      "bin": "A-05-2",
+      "discontinued": false
+    },
+    {
+      "sku": "SCREW-4X40",
+      "name": "4x40 countersunk screw",
+      "unit": "each",
+      "unitCost": 11,
+      "reorderLevel": 1200,
+      "tags": [
+        "fasteners"
+      ],
+      "bin": "A-06-1",
+      "discontinued": false
+    },
+    {
+      "sku": "ROPE-12",
+      "name": "12mm polyester rope",
+      "unit": "metre",
+      "unitCost": 315,
+      "reorderLevel": 50,
+      "tags": [
+        "rigging"
+      ],
+      "bin": "C-01-1",
+      "discontinued": false
+    },
+    {
+      "sku": "ROPE-16",
+      "name": "16mm polyester rope",
+      "unit": "metre",
+      "unitCost": 480,
+      "reorderLevel": 40,
+      "tags": [
+        "rigging"
+      ],
+      "bin": "C-01-2",
+      "discontinued": false
+    },
+    {
+      "sku": "SHACK-8",
+      "name": "8mm bow shackle",
+      "unit": "each",
+      "unitCost": 1240,
+      "reorderLevel": 30,
+      "tags": [
+        "rigging",
+        "steel"
+      ],
+      "bin": "C-02-1",
+      "discontinued": false
+    },
+    {
+      "sku": "THIMB-12",
+      "name": "12mm rope thimble",
+      "unit": "each",
+      "unitCost": 340,
+      "reorderLevel": 40,
+      "tags": [
+        "rigging"
+      ],
+      "bin": "C-02-2",
+      "discontinued": false
+    },
+    {
+      "sku": "TAPE-DUCT",
+      "name": "Duct tape, 50mm x 30m",
+      "unit": "each",
+      "unitCost": 890,
+      "reorderLevel": 24,
+      "tags": [
+        "consumables"
+      ],
+      "bin": "B-01-1",
+      "discontinued": false
+    },
+    {
+      "sku": "TAPE-MASK",
+      "name": "Masking tape, 24mm",
+      "unit": "each",
+      "unitCost": 310,
+      "reorderLevel": 40,
+      "tags": [
+        "consumables"
+      ],
+      "bin": "B-01-2",
+      "discontinued": false
+    },
+    {
+      "sku": "GLOVE-L",
+      "name": "Riggers gloves, large",
+      "unit": "each",
+      "unitCost": 1850,
+      "reorderLevel": 20,
+      "tags": [
+        "ppe"
+      ],
+      "bin": "B-02-1",
+      "discontinued": false
+    },
+    {
+      "sku": "GLOVE-XL",
+      "name": "Riggers gloves, XL",
+      "unit": "each",
+      "unitCost": 1850,
+      "reorderLevel": 20,
+      "tags": [
+        "ppe"
+      ],
+      "bin": "B-02-2",
+      "discontinued": true
+    },
+    {
+      "sku": "HELM-WHT",
+      "name": "Hard hat, white",
+      "unit": "each",
+      "unitCost": 3400,
+      "reorderLevel": 12,
+      "tags": [
+        "ppe"
+      ],
+      "bin": "B-03-1",
+      "discontinued": false
+    },
+    {
+      "sku": "VEST-HV",
+      "name": "Hi-vis vest",
+      "unit": "each",
+      "unitCost": 1200,
+      "reorderLevel": 30,
+      "tags": [
+        "ppe"
+      ],
+      "bin": "B-03-2",
+      "discontinued": false
+    },
+    {
+      "sku": "OIL-CHAIN",
+      "name": "Chain oil, 1L",
+      "unit": "litre",
+      "unitCost": 1450,
+      "reorderLevel": 12,
+      "tags": [
+        "lubricants"
+      ],
+      "bin": "D-01-1",
+      "discontinued": false
+    },
+    {
+      "sku": "GREASE-EP",
+      "name": "EP2 grease, 500g",
+      "unit": "each",
+      "unitCost": 980,
+      "reorderLevel": 15,
+      "tags": [
+        "lubricants"
+      ],
+      "bin": "D-01-2",
+      "discontinued": false
+    },
+    {
+      "sku": "SOLV-DEG",
+      "name": "Degreaser, 5L",
+      "unit": "litre",
+      "unitCost": 2600,
+      "reorderLevel": 8,
+      "tags": [
+        "chemicals"
+      ],
+      "bin": "D-02-1",
+      "discontinued": false
+    },
+    {
+      "sku": "PAINT-PRIM",
+      "name": "Zinc primer, 4L",
+      "unit": "litre",
+      "unitCost": 5200,
+      "reorderLevel": 6,
+      "tags": [
+        "chemicals"
+      ],
+      "bin": "D-02-2",
+      "discontinued": false
+    },
+    {
+      "sku": "BLADE-SAW",
+      "name": "Reciprocating saw blade",
+      "unit": "each",
+      "unitCost": 640,
+      "reorderLevel": 25,
+      "tags": [
+        "tools"
+      ],
+      "bin": "E-01-1",
+      "discontinued": false
+    },
+    {
+      "sku": "DRILL-6",
+      "name": "6mm HSS drill bit",
+      "unit": "each",
+      "unitCost": 380,
+      "reorderLevel": 30,
+      "tags": [
+        "tools"
+      ],
+      "bin": "E-01-2",
+      "discontinued": false
+    },
+    {
+      "sku": "DRILL-8",
+      "name": "8mm HSS drill bit",
+      "unit": "each",
+      "unitCost": 460,
+      "reorderLevel": 30,
+      "tags": [
+        "tools"
+      ],
+      "bin": "E-01-3",
+      "discontinued": false
+    },
+    {
+      "sku": "STRAP-25",
+      "name": "25mm ratchet strap, 4m",
+      "unit": "each",
+      "unitCost": 1690,
+      "reorderLevel": 20,
+      "tags": [
+        "rigging"
+      ],
+      "bin": "C-03-1",
+      "discontinued": false
+    },
+    {
+      "sku": "CHAIN-6",
+      "name": "6mm short link chain",
+      "unit": "metre",
+      "unitCost": 720,
+      "reorderLevel": 60,
+      "tags": [
+        "rigging",
+        "steel"
+      ],
+      "bin": "C-03-2",
+      "discontinued": false
+    },
+    {
+      "sku": "PADLK-40",
+      "name": "40mm brass padlock",
+      "unit": "each",
+      "unitCost": 1580,
+      "reorderLevel": 10,
+      "tags": [
+        "security"
+      ],
+      "bin": "E-02-1",
+      "discontinued": false
+    }
+  ],
+  "movements": [
+    {
+      "id": "MV-20260302-0019",
+      "sku": "PAINT-PRIM",
+      "kind": "receipt",
+      "quantity": 30,
+      "unitCost": 5200,
+      "at": "2026-03-02T08:10:00+13:00",
+      "reference": "PO-1005"
+    },
+    {
+      "id": "MV-20260302-0023",
+      "sku": "STRAP-25",
+      "kind": "receipt",
+      "quantity": 40,
+      "unitCost": 1690,
+      "at": "2026-03-02T09:35:00+13:00",
+      "reference": "PO-1008"
+    },
+    {
+      "id": "MV-20260302-0005",
+      "sku": "SCREW-4X40",
+      "kind": "receipt",
+      "quantity": 6000,
+      "unitCost": 11,
+      "at": "2026-03-02T09:44:00+13:00",
+      "reference": "PO-1006"
+    },
+    {
+      "id": "MV-20260303-0002",
+      "sku": "BOLT-M10",
+      "kind": "receipt",
+      "quantity": 750,
+      "unitCost": 78,
+      "at": "2026-03-03T08:08:00+13:00",
+      "reference": "PO-1003"
+    },
+    {
+      "id": "MV-20260303-0009",
+      "sku": "THIMB-12",
+      "kind": "receipt",
+      "quantity": 160,
+      "unitCost": 340,
+      "at": "2026-03-03T10:10:00+13:00",
+      "reference": "PO-1006"
+    },
+    {
+      "id": "MV-20260303-0018",
+      "sku": "SOLV-DEG",
+      "kind": "receipt",
+      "quantity": 40,
+      "unitCost": 2600,
+      "at": "2026-03-03T10:17:00+13:00",
+      "reference": "PO-1001"
+    },
+    {
+      "id": "MV-20260303-0024",
+      "sku": "CHAIN-6",
+      "kind": "receipt",
+      "quantity": 240,
+      "unitCost": 720,
+      "at": "2026-03-03T10:37:00+13:00",
+      "reference": "PO-1006"
+    },
+    {
+      "id": "MV-20260303-0006",
+      "sku": "ROPE-12",
+      "kind": "receipt",
+      "quantity": 100,
+      "unitCost": 315,
+      "at": "2026-03-03T11:26:00+13:00",
+      "reference": "PO-1006"
+    },
+    {
+      "id": "MV-20260303-0020",
+      "sku": "BLADE-SAW",
+      "kind": "receipt",
+      "quantity": 75,
+      "unitCost": 640,
+      "at": "2026-03-03T11:28:00+13:00",
+      "reference": "PO-1008"
+    },
+    {
+      "id": "MV-20260304-0003",
+      "sku": "NUT-M8",
+      "kind": "receipt",
+      "quantity": 3000,
+      "unitCost": 18,
+      "at": "2026-03-04T08:42:00+13:00",
+      "reference": "PO-1002"
+    },
+    {
+      "id": "MV-20260304-0013",
+      "sku": "GLOVE-XL",
+      "kind": "receipt",
+      "quantity": 100,
+      "unitCost": 1850,
+      "at": "2026-03-04T08:42:00+13:00",
+      "reference": "PO-1009"
+    },
+    {
+      "id": "MV-20260304-0004",
+      "sku": "WASH-M8",
+      "kind": "receipt",
+      "quantity": 4500,
+      "unitCost": 6,
+      "at": "2026-03-04T09:40:00+13:00",
+      "reference": "PO-1001"
+    },
+    {
+      "id": "MV-20260304-0021",
+      "sku": "DRILL-6",
+      "kind": "receipt",
+      "quantity": 60,
+      "unitCost": 380,
+      "at": "2026-03-04T09:59:00+13:00",
+      "reference": "PO-1002"
+    },
+    {
+      "id": "MV-20260304-0001",
+      "sku": "BOLT-M8",
+      "kind": "receipt",
+      "quantity": 800,
+      "unitCost": 42,
+      "at": "2026-03-04T10:11:00+13:00",
+      "reference": "PO-1003"
+    },
+    {
+      "id": "MV-20260304-0017",
+      "sku": "GREASE-EP",
+      "kind": "receipt",
+      "quantity": 30,
+      "unitCost": 980,
+      "at": "2026-03-04T10:33:00+13:00",
+      "reference": "PO-1002"
+    },
+    {
+      "id": "MV-20260304-0007",
+      "sku": "ROPE-16",
+      "kind": "receipt",
+      "quantity": 200,
+      "unitCost": 480,
+      "at": "2026-03-04T10:58:00+13:00",
+      "reference": "PO-1001"
+    },
+    {
+      "id": "MV-20260304-0012",
+      "sku": "GLOVE-L",
+      "kind": "receipt",
+      "quantity": 40,
+      "unitCost": 1850,
+      "at": "2026-03-04T11:11:00+13:00",
+      "reference": "PO-1001"
+    },
+    {
+      "id": "MV-20260304-0022",
+      "sku": "DRILL-8",
+      "kind": "receipt",
+      "quantity": 90,
+      "unitCost": 460,
+      "at": "2026-03-04T11:13:00+13:00",
+      "reference": "PO-1007"
+    },
+    {
+      "id": "MV-20260304-0016",
+      "sku": "OIL-CHAIN",
+      "kind": "receipt",
+      "quantity": 60,
+      "unitCost": 1450,
+      "at": "2026-03-04T11:59:00+13:00",
+      "reference": "PO-1005"
+    },
+    {
+      "id": "MV-20260305-0025",
+      "sku": "PADLK-40",
+      "kind": "receipt",
+      "quantity": 40,
+      "unitCost": 1580,
+      "at": "2026-03-05T10:58:00+13:00",
+      "reference": "PO-1002"
+    },
+    {
+      "id": "MV-20260305-0014",
+      "sku": "HELM-WHT",
+      "kind": "receipt",
+      "quantity": 24,
+      "unitCost": 3400,
+      "at": "2026-03-05T11:53:00+13:00",
+      "reference": "PO-1002"
+    },
+    {
+      "id": "MV-20260306-0010",
+      "sku": "TAPE-DUCT",
+      "kind": "receipt",
+      "quantity": 96,
+      "unitCost": 890,
+      "at": "2026-03-06T08:22:00+13:00",
+      "reference": "PO-1003"
+    },
+    {
+      "id": "MV-20260306-0015",
+      "sku": "VEST-HV",
+      "kind": "receipt",
+      "quantity": 120,
+      "unitCost": 1200,
+      "at": "2026-03-06T08:54:00+13:00",
+      "reference": "PO-1007"
+    },
+    {
+      "id": "MV-20260306-0008",
+      "sku": "SHACK-8",
+      "kind": "receipt",
+      "quantity": 90,
+      "unitCost": 1240,
+      "at": "2026-03-06T10:33:00+13:00",
+      "reference": "PO-1007"
+    },
+    {
+      "id": "MV-20260306-0011",
+      "sku": "TAPE-MASK",
+      "kind": "receipt",
+      "quantity": 160,
+      "unitCost": 310,
+      "at": "2026-03-06T10:45:00+13:00",
+      "reference": "PO-1001"
+    },
+    {
+      "id": "MV-20260307-0028",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 980,
+      "at": "2026-03-07T10:24:00+13:00",
+      "reference": "SO-2304"
+    },
+    {
+      "id": "MV-20260307-0027",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 980,
+      "at": "2026-03-07T12:22:00+13:00",
+      "reference": "SO-2241"
+    },
+    {
+      "id": "MV-20260307-0026",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -57,
+      "unitCost": 78,
+      "at": "2026-03-07T14:09:00+13:00",
+      "reference": "SO-2212"
+    },
+    {
+      "id": "MV-20260309-0031",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1580,
+      "at": "2026-03-09T07:18:00+13:00",
+      "reference": "SO-2077"
+    },
+    {
+      "id": "MV-20260309-0032",
+      "sku": "VEST-HV",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1200,
+      "at": "2026-03-09T09:07:00+13:00",
+      "reference": "SO-2323"
+    },
+    {
+      "id": "MV-20260309-0029",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 3400,
+      "at": "2026-03-09T13:30:00+13:00",
+      "reference": "SO-2055"
+    },
+    {
+      "id": "MV-20260309-0030",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -27,
+      "unitCost": 18,
+      "at": "2026-03-09T14:45:00+13:00",
+      "reference": "SO-2311"
+    },
+    {
+      "id": "MV-20260309-0033",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -112,
+      "unitCost": 6,
+      "at": "2026-03-09T16:20:00+13:00",
+      "reference": "SO-2116"
+    },
+    {
+      "id": "MV-20260311-0034",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 980,
+      "at": "2026-03-11T07:50:00+13:00",
+      "reference": "SO-2062"
+    },
+    {
+      "id": "MV-20260311-0038",
+      "sku": "BLADE-SAW",
+      "kind": "receipt",
+      "quantity": 25,
+      "unitCost": 616,
+      "at": "2026-03-11T12:22:00+13:00",
+      "reference": "PO-1048"
+    },
+    {
+      "id": "MV-20260311-0036",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 720,
+      "at": "2026-03-11T12:32:00+13:00",
+      "reference": "SO-2131"
+    },
+    {
+      "id": "MV-20260311-0035",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1580,
+      "at": "2026-03-11T12:42:00+13:00",
+      "reference": "SO-2336"
+    },
+    {
+      "id": "MV-20260311-0037",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 890,
+      "at": "2026-03-11T16:10:00+13:00",
+      "reference": "SO-2155"
+    },
+    {
+      "id": "MV-20260313-0040",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -10,
+      "unitCost": 340,
+      "at": "2026-03-13T10:35:00+13:00",
+      "reference": "SO-2140"
+    },
+    {
+      "id": "MV-20260313-0039",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 2600,
+      "at": "2026-03-13T15:47:00+13:00",
+      "reference": "SO-2157"
+    },
+    {
+      "id": "MV-20260315-0041",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1450,
+      "at": "2026-03-15T11:47:00+13:00",
+      "reference": "SO-2344"
+    },
+    {
+      "id": "MV-20260315-0042",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -12,
+      "unitCost": 720,
+      "at": "2026-03-15T12:51:00+13:00",
+      "reference": "SO-2127"
+    },
+    {
+      "id": "MV-20260317-0043",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 315,
+      "at": "2026-03-17T07:49:00+13:00",
+      "reference": "SO-2289"
+    },
+    {
+      "id": "MV-20260317-0045",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -133,
+      "unitCost": 18,
+      "at": "2026-03-17T11:08:00+13:00",
+      "reference": "SO-2352"
+    },
+    {
+      "id": "MV-20260317-0046",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -184,
+      "unitCost": 6,
+      "at": "2026-03-17T11:38:00+13:00",
+      "reference": "SO-2231"
+    },
+    {
+      "id": "MV-20260317-0044",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 1850,
+      "at": "2026-03-17T14:11:00+13:00",
+      "reference": "SO-2248"
+    },
+    {
+      "id": "MV-20260319-0047",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 3400,
+      "at": "2026-03-19T10:12:00+13:00",
+      "reference": "SO-2236"
+    },
+    {
+      "id": "MV-20260319-0050",
+      "sku": "VEST-HV",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1200,
+      "at": "2026-03-19T11:19:00+13:00",
+      "reference": "SO-2338"
+    },
+    {
+      "id": "MV-20260319-0049",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 5200,
+      "at": "2026-03-19T11:39:00+13:00",
+      "reference": "SO-2136"
+    },
+    {
+      "id": "MV-20260319-0048",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 315,
+      "at": "2026-03-19T12:39:00+13:00",
+      "reference": "SO-2299"
+    },
+    {
+      "id": "MV-20260321-0051",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -157,
+      "unitCost": 6,
+      "at": "2026-03-21T11:06:00+13:00",
+      "reference": "SO-2386"
+    },
+    {
+      "id": "MV-20260321-0053",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1580,
+      "at": "2026-03-21T12:20:00+13:00",
+      "reference": "SO-2167"
+    },
+    {
+      "id": "MV-20260321-0052",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 5200,
+      "at": "2026-03-21T13:36:00+13:00",
+      "reference": "SO-2373"
+    },
+    {
+      "id": "MV-20260323-0057",
+      "sku": "ROPE-16",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 480,
+      "at": "2026-03-23T07:18:00+13:00",
+      "reference": "SO-2015"
+    },
+    {
+      "id": "MV-20260323-0056",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -110,
+      "unitCost": 6,
+      "at": "2026-03-23T07:32:00+13:00",
+      "reference": "SO-2292"
+    },
+    {
+      "id": "MV-20260323-0054",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -8,
+      "unitCost": 42,
+      "at": "2026-03-23T07:54:00+13:00",
+      "reference": "SO-2287"
+    },
+    {
+      "id": "MV-20260323-0055",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1240,
+      "at": "2026-03-23T12:41:00+13:00",
+      "reference": "SO-2339"
+    },
+    {
+      "id": "MV-20260325-0058",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1240,
+      "at": "2026-03-25T07:58:00+13:00",
+      "reference": "SO-2299"
+    },
+    {
+      "id": "MV-20260325-0063",
+      "sku": "DRILL-8",
+      "kind": "receipt",
+      "quantity": 90,
+      "unitCost": 445,
+      "at": "2026-03-25T08:59:00+13:00",
+      "reference": "PO-1011"
+    },
+    {
+      "id": "MV-20260325-0059",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 3400,
+      "at": "2026-03-25T11:23:00+13:00",
+      "reference": "SO-2277"
+    },
+    {
+      "id": "MV-20260325-0061",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 890,
+      "at": "2026-03-25T12:24:00+13:00",
+      "reference": "SO-2116"
+    },
+    {
+      "id": "MV-20260325-0062",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -120,
+      "unitCost": 18,
+      "at": "2026-03-25T13:22:00+13:00",
+      "reference": "SO-2049"
+    },
+    {
+      "id": "MV-20260325-0060",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 310,
+      "at": "2026-03-25T16:39:00+13:00",
+      "reference": "SO-2243"
+    },
+    {
+      "id": "MV-20260327-0066",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 3400,
+      "at": "2026-03-27T11:32:00+13:00",
+      "reference": "SO-2120"
+    },
+    {
+      "id": "MV-20260327-0067",
+      "sku": "WASH-M8",
+      "kind": "receipt",
+      "quantity": 1800,
+      "unitCost": 6,
+      "at": "2026-03-27T11:47:00+13:00",
+      "reference": "PO-1018"
+    },
+    {
+      "id": "MV-20260327-0064",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 460,
+      "at": "2026-03-27T13:06:00+13:00",
+      "reference": "SO-2051"
+    },
+    {
+      "id": "MV-20260327-0065",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -13,
+      "unitCost": 78,
+      "at": "2026-03-27T13:50:00+13:00",
+      "reference": "SO-2144"
+    },
+    {
+      "id": "MV-20260407-0069",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1450,
+      "at": "2026-04-07T10:20:00+13:00",
+      "reference": "SO-2244"
+    },
+    {
+      "id": "MV-20260407-0068",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -93,
+      "unitCost": 42,
+      "at": "2026-04-07T10:47:00+13:00",
+      "reference": "SO-2036"
+    },
+    {
+      "id": "MV-20260407-0070",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 460,
+      "at": "2026-04-07T12:27:00+13:00",
+      "reference": "SO-2114"
+    },
+    {
+      "id": "MV-20260407-0071",
+      "sku": "BLADE-SAW",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 640,
+      "at": "2026-04-07T13:59:00+13:00",
+      "reference": "SO-2203"
+    },
+    {
+      "id": "MV-20260407-0072",
+      "sku": "VEST-HV",
+      "kind": "return",
+      "quantity": 3,
+      "unitCost": 1200,
+      "at": "2026-04-07T14:59:00+13:00",
+      "reference": "SO-2118",
+      "note": "customer return, unopened"
+    },
+    {
+      "id": "MV-20260409-0073",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1690,
+      "at": "2026-04-09T08:06:00+13:00",
+      "reference": "SO-2212"
+    },
+    {
+      "id": "MV-20260409-0074",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 5200,
+      "at": "2026-04-09T10:28:00+13:00",
+      "reference": "SO-2052"
+    },
+    {
+      "id": "MV-20260409-0075",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -86,
+      "unitCost": 18,
+      "at": "2026-04-09T15:08:00+13:00",
+      "reference": "SO-2142"
+    },
+    {
+      "id": "MV-20260411-0076",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 1240,
+      "at": "2026-04-11T09:06:00+13:00",
+      "reference": "SO-2203"
+    },
+    {
+      "id": "MV-20260411-0077",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -23,
+      "unitCost": 42,
+      "at": "2026-04-11T10:03:00+13:00",
+      "reference": "SO-2124"
+    },
+    {
+      "id": "MV-20260411-0078",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -145,
+      "unitCost": 18,
+      "at": "2026-04-11T13:19:00+13:00",
+      "reference": "SO-2124"
+    },
+    {
+      "id": "MV-20260413-0080",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 310,
+      "at": "2026-04-13T08:24:00+13:00",
+      "reference": "SO-2083"
+    },
+    {
+      "id": "MV-20260413-0079",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1580,
+      "at": "2026-04-13T09:18:00+13:00",
+      "reference": "SO-2164"
+    },
+    {
+      "id": "MV-20260413-0081",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -118,
+      "unitCost": 6,
+      "at": "2026-04-13T11:28:00+13:00",
+      "reference": "SO-2342"
+    },
+    {
+      "id": "MV-20260413-0082",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 340,
+      "at": "2026-04-13T13:19:00+13:00",
+      "reference": "SO-2110"
+    },
+    {
+      "id": "MV-20260413-0083",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -19,
+      "unitCost": 78,
+      "at": "2026-04-13T16:10:00+13:00",
+      "reference": "SO-2015"
+    },
+    {
+      "id": "MV-20260415-0084",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -152,
+      "unitCost": 6,
+      "at": "2026-04-15T08:23:00+13:00",
+      "reference": "SO-2050"
+    },
+    {
+      "id": "MV-20260415-0085",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -138,
+      "unitCost": 11,
+      "at": "2026-04-15T08:51:00+13:00",
+      "reference": "SO-2023"
+    },
+    {
+      "id": "MV-20260417-0087",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1450,
+      "at": "2026-04-17T10:12:00+13:00",
+      "reference": "SO-2248"
+    },
+    {
+      "id": "MV-20260417-0088",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1850,
+      "at": "2026-04-17T12:19:00+13:00",
+      "reference": "SO-2145"
+    },
+    {
+      "id": "MV-20260417-0086",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 310,
+      "at": "2026-04-17T14:25:00+13:00",
+      "reference": "SO-2033"
+    },
+    {
+      "id": "MV-20260419-0089",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 42,
+      "at": "2026-04-19T07:55:00+13:00",
+      "reference": "SO-2359"
+    },
+    {
+      "id": "MV-20260419-0090",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1850,
+      "at": "2026-04-19T08:04:00+13:00",
+      "reference": "SO-2072"
+    },
+    {
+      "id": "MV-20260419-0094",
+      "sku": "SCREW-4X40",
+      "kind": "receipt",
+      "quantity": 3600,
+      "unitCost": 12,
+      "at": "2026-04-19T08:18:00+13:00",
+      "reference": "PO-1020"
+    },
+    {
+      "id": "MV-20260419-0091",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-04-19T11:48:00+13:00",
+      "reference": "SO-2391"
+    },
+    {
+      "id": "MV-20260419-0093",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1690,
+      "at": "2026-04-19T13:43:00+13:00",
+      "reference": "SO-2247"
+    },
+    {
+      "id": "MV-20260419-0092",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 890,
+      "at": "2026-04-19T15:59:00+13:00",
+      "reference": "SO-2149"
+    },
+    {
+      "id": "MV-20260421-0099",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -156,
+      "unitCost": 11,
+      "at": "2026-04-21T07:09:00+13:00",
+      "reference": "SO-2169"
+    },
+    {
+      "id": "MV-20260421-0097",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 310,
+      "at": "2026-04-21T10:28:00+13:00",
+      "reference": "SO-2068"
+    },
+    {
+      "id": "MV-20260421-0095",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1450,
+      "at": "2026-04-21T12:02:00+13:00",
+      "reference": "SO-2070"
+    },
+    {
+      "id": "MV-20260421-0098",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 460,
+      "at": "2026-04-21T12:48:00+13:00",
+      "reference": "SO-2269"
+    },
+    {
+      "id": "MV-20260421-0096",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1850,
+      "at": "2026-04-21T15:46:00+13:00",
+      "reference": "SO-2254"
+    },
+    {
+      "id": "MV-20260423-0100",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 315,
+      "at": "2026-04-23T07:25:00+13:00",
+      "reference": "SO-2266"
+    },
+    {
+      "id": "MV-20260423-0101",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 310,
+      "at": "2026-04-23T08:21:00+13:00",
+      "reference": "SO-2307"
+    },
+    {
+      "id": "MV-20260425-0104",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 380,
+      "at": "2026-04-25T07:19:00+13:00",
+      "reference": "SO-2124"
+    },
+    {
+      "id": "MV-20260425-0102",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -26,
+      "unitCost": 18,
+      "at": "2026-04-25T07:39:00+13:00",
+      "reference": "SO-2392"
+    },
+    {
+      "id": "MV-20260425-0103",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -269,
+      "unitCost": 11,
+      "at": "2026-04-25T07:49:00+13:00",
+      "reference": "SO-2335"
+    },
+    {
+      "id": "MV-20260425-0105",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 890,
+      "at": "2026-04-25T16:09:00+13:00",
+      "reference": "SO-2019"
+    },
+    {
+      "id": "MV-20260427-0108",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1690,
+      "at": "2026-04-27T07:38:00+13:00",
+      "reference": "SO-2182"
+    },
+    {
+      "id": "MV-20260427-0110",
+      "sku": "SCREW-4X40",
+      "kind": "receipt",
+      "quantity": 2400,
+      "unitCost": 12,
+      "at": "2026-04-27T12:21:00+13:00",
+      "reference": "PO-1034"
+    },
+    {
+      "id": "MV-20260427-0107",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1240,
+      "at": "2026-04-27T14:27:00+13:00",
+      "reference": "SO-2321"
+    },
+    {
+      "id": "MV-20260427-0106",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 720,
+      "at": "2026-04-27T14:45:00+13:00",
+      "reference": "SO-2149"
+    },
+    {
+      "id": "MV-20260427-0109",
+      "sku": "BLADE-SAW",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 640,
+      "at": "2026-04-27T16:21:00+13:00",
+      "reference": "SO-2209"
+    },
+    {
+      "id": "MV-20260507-0112",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1580,
+      "at": "2026-05-07T09:47:00+12:00",
+      "reference": "SO-2087"
+    },
+    {
+      "id": "MV-20260507-0114",
+      "sku": "SHACK-8",
+      "kind": "receipt",
+      "quantity": 60,
+      "unitCost": 1320,
+      "at": "2026-05-07T11:04:00+12:00",
+      "reference": "PO-1089"
+    },
+    {
+      "id": "MV-20260507-0111",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -42,
+      "unitCost": 18,
+      "at": "2026-05-07T15:49:00+12:00",
+      "reference": "SO-2206"
+    },
+    {
+      "id": "MV-20260507-0113",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 5200,
+      "at": "2026-05-07T15:53:00+12:00",
+      "reference": "SO-2065"
+    },
+    {
+      "id": "MV-20260509-0116",
+      "sku": "ROPE-16",
+      "kind": "pick",
+      "quantity": -8,
+      "unitCost": 480,
+      "at": "2026-05-09T08:01:00+12:00",
+      "reference": "SO-2264"
+    },
+    {
+      "id": "MV-20260509-0117",
+      "sku": "WASH-M8",
+      "kind": "receipt",
+      "quantity": 2700,
+      "unitCost": 7,
+      "at": "2026-05-09T11:02:00+12:00",
+      "reference": "PO-1048"
+    },
+    {
+      "id": "MV-20260509-0115",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -94,
+      "unitCost": 11,
+      "at": "2026-05-09T13:47:00+12:00",
+      "reference": "SO-2195"
+    },
+    {
+      "id": "MV-20260511-0119",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -14,
+      "unitCost": 720,
+      "at": "2026-05-11T08:02:00+12:00",
+      "reference": "SO-2196"
+    },
+    {
+      "id": "MV-20260511-0121",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 315,
+      "at": "2026-05-11T08:13:00+12:00",
+      "reference": "SO-2012"
+    },
+    {
+      "id": "MV-20260511-0118",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 980,
+      "at": "2026-05-11T12:10:00+12:00",
+      "reference": "SO-2143"
+    },
+    {
+      "id": "MV-20260511-0122",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1850,
+      "at": "2026-05-11T14:32:00+12:00",
+      "reference": "SO-2279"
+    },
+    {
+      "id": "MV-20260511-0120",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -59,
+      "unitCost": 18,
+      "at": "2026-05-11T15:17:00+12:00",
+      "reference": "SO-2310"
+    },
+    {
+      "id": "MV-20260513-0124",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 380,
+      "at": "2026-05-13T09:15:00+12:00",
+      "reference": "SO-2327"
+    },
+    {
+      "id": "MV-20260513-0123",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 460,
+      "at": "2026-05-13T16:01:00+12:00",
+      "reference": "SO-2367"
+    },
+    {
+      "id": "MV-20260515-0129",
+      "sku": "BOLT-M10",
+      "kind": "receipt",
+      "quantity": 250,
+      "unitCost": 74,
+      "at": "2026-05-15T08:58:00+12:00",
+      "reference": "PO-1057"
+    },
+    {
+      "id": "MV-20260515-0127",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -10,
+      "unitCost": 78,
+      "at": "2026-05-15T13:26:00+12:00",
+      "reference": "SO-2124"
+    },
+    {
+      "id": "MV-20260515-0126",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-05-15T16:10:00+12:00",
+      "reference": "SO-2366"
+    },
+    {
+      "id": "MV-20260515-0128",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1850,
+      "at": "2026-05-15T16:14:00+12:00",
+      "reference": "SO-2378"
+    },
+    {
+      "id": "MV-20260515-0125",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -48,
+      "unitCost": 42,
+      "at": "2026-05-15T16:43:00+12:00",
+      "reference": "SO-2020"
+    },
+    {
+      "id": "MV-20260517-0131",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -57,
+      "unitCost": 78,
+      "at": "2026-05-17T07:53:00+12:00",
+      "reference": "SO-2212"
+    },
+    {
+      "id": "MV-20260517-0132",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 720,
+      "at": "2026-05-17T09:28:00+12:00",
+      "reference": "SO-2284"
+    },
+    {
+      "id": "MV-20260517-0133",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 5200,
+      "at": "2026-05-17T09:54:00+12:00",
+      "reference": "SO-2178"
+    },
+    {
+      "id": "MV-20260517-0130",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 460,
+      "at": "2026-05-17T13:01:00+12:00",
+      "reference": "SO-2010"
+    },
+    {
+      "id": "MV-20260519-0134",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 315,
+      "at": "2026-05-19T08:24:00+12:00",
+      "reference": "SO-2202"
+    },
+    {
+      "id": "MV-20260519-0135",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -8,
+      "unitCost": 340,
+      "at": "2026-05-19T08:30:00+12:00",
+      "reference": "SO-2126"
+    },
+    {
+      "id": "MV-20260519-0137",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -200,
+      "unitCost": 11,
+      "at": "2026-05-19T09:16:00+12:00",
+      "reference": "SO-2054"
+    },
+    {
+      "id": "MV-20260519-0136",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -99,
+      "unitCost": 42,
+      "at": "2026-05-19T10:01:00+12:00",
+      "reference": "SO-2305"
+    },
+    {
+      "id": "MV-20260521-0138",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 3400,
+      "at": "2026-05-21T07:57:00+12:00",
+      "reference": "SO-2302"
+    },
+    {
+      "id": "MV-20260521-0139",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -54,
+      "unitCost": 42,
+      "at": "2026-05-21T11:12:00+12:00",
+      "reference": "SO-2229"
+    },
+    {
+      "id": "MV-20260521-0140",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 380,
+      "at": "2026-05-21T12:40:00+12:00",
+      "reference": "SO-2092"
+    },
+    {
+      "id": "MV-20260523-0141",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1240,
+      "at": "2026-05-23T09:30:00+12:00",
+      "reference": "SO-2367"
+    },
+    {
+      "id": "MV-20260523-0142",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 980,
+      "at": "2026-05-23T13:27:00+12:00",
+      "reference": "SO-2380"
+    },
+    {
+      "id": "MV-20260523-0143",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 42,
+      "at": "2026-05-23T14:32:00+12:00",
+      "reference": "SO-2035"
+    },
+    {
+      "id": "MV-20260525-0146",
+      "sku": "ROPE-16",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 480,
+      "at": "2026-05-25T09:55:00+12:00",
+      "reference": "SO-2024"
+    },
+    {
+      "id": "MV-20260525-0147",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -91,
+      "unitCost": 18,
+      "at": "2026-05-25T13:05:00+12:00",
+      "reference": "SO-2317"
+    },
+    {
+      "id": "MV-20260525-0145",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 380,
+      "at": "2026-05-25T14:04:00+12:00",
+      "reference": "SO-2110"
+    },
+    {
+      "id": "MV-20260525-0144",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 315,
+      "at": "2026-05-25T14:37:00+12:00",
+      "reference": "SO-2263"
+    },
+    {
+      "id": "MV-20260527-0148",
+      "sku": "VEST-HV",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1200,
+      "at": "2026-05-27T07:10:00+12:00",
+      "reference": "SO-2021"
+    },
+    {
+      "id": "MV-20260527-0150",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 720,
+      "at": "2026-05-27T11:35:00+12:00",
+      "reference": "SO-2220"
+    },
+    {
+      "id": "MV-20260527-0151",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 980,
+      "at": "2026-05-27T13:53:00+12:00",
+      "reference": "SO-2030"
+    },
+    {
+      "id": "MV-20260527-0149",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1450,
+      "at": "2026-05-27T14:40:00+12:00",
+      "reference": "SO-2398"
+    },
+    {
+      "id": "MV-20260607-0155",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1690,
+      "at": "2026-06-07T07:56:00+12:00",
+      "reference": "SO-2155"
+    },
+    {
+      "id": "MV-20260607-0153",
+      "sku": "CHAIN-6",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 720,
+      "at": "2026-06-07T08:13:00+12:00",
+      "reference": "SO-2196"
+    },
+    {
+      "id": "MV-20260607-0154",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -141,
+      "unitCost": 11,
+      "at": "2026-06-07T08:39:00+12:00",
+      "reference": "SO-2365"
+    },
+    {
+      "id": "MV-20260607-0152",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 3400,
+      "at": "2026-06-07T12:39:00+12:00",
+      "reference": "SO-2184"
+    },
+    {
+      "id": "MV-20260609-0158",
+      "sku": "CHAIN-6",
+      "kind": "receipt",
+      "quantity": 120,
+      "unitCost": 701,
+      "at": "2026-06-09T09:22:00+12:00",
+      "reference": "PO-1072"
+    },
+    {
+      "id": "MV-20260609-0156",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 890,
+      "at": "2026-06-09T13:02:00+12:00",
+      "reference": "SO-2311"
+    },
+    {
+      "id": "MV-20260609-0157",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 460,
+      "at": "2026-06-09T13:05:00+12:00",
+      "reference": "SO-2395"
+    },
+    {
+      "id": "MV-20260611-0159",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -33,
+      "unitCost": 42,
+      "at": "2026-06-11T08:49:00+12:00",
+      "reference": "SO-2253"
+    },
+    {
+      "id": "MV-20260611-0160",
+      "sku": "ROPE-16",
+      "kind": "pick",
+      "quantity": -10,
+      "unitCost": 480,
+      "at": "2026-06-11T13:30:00+12:00",
+      "reference": "SO-2316"
+    },
+    {
+      "id": "MV-20260613-0164",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -8,
+      "unitCost": 310,
+      "at": "2026-06-13T08:09:00+12:00",
+      "reference": "SO-2384"
+    },
+    {
+      "id": "MV-20260613-0163",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -66,
+      "unitCost": 42,
+      "at": "2026-06-13T14:24:00+12:00",
+      "reference": "SO-2398"
+    },
+    {
+      "id": "MV-20260613-0162",
+      "sku": "BLADE-SAW",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 640,
+      "at": "2026-06-13T16:50:00+12:00",
+      "reference": "SO-2287"
+    },
+    {
+      "id": "MV-20260613-0161",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-06-13T16:59:00+12:00",
+      "reference": "SO-2169"
+    },
+    {
+      "id": "MV-20260615-0167",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -125,
+      "unitCost": 6,
+      "at": "2026-06-15T12:30:00+12:00",
+      "reference": "SO-2333"
+    },
+    {
+      "id": "MV-20260615-0165",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -52,
+      "unitCost": 78,
+      "at": "2026-06-15T13:24:00+12:00",
+      "reference": "SO-2043"
+    },
+    {
+      "id": "MV-20260615-0168",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 315,
+      "at": "2026-06-15T15:13:00+12:00",
+      "reference": "SO-2060"
+    },
+    {
+      "id": "MV-20260615-0166",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 380,
+      "at": "2026-06-15T16:07:00+12:00",
+      "reference": "SO-2330"
+    },
+    {
+      "id": "MV-20260617-0169",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-06-17T07:08:00+12:00",
+      "reference": "SO-2314"
+    },
+    {
+      "id": "MV-20260617-0170",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1450,
+      "at": "2026-06-17T09:21:00+12:00",
+      "reference": "SO-2291"
+    },
+    {
+      "id": "MV-20260617-0172",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 3400,
+      "at": "2026-06-17T12:36:00+12:00",
+      "reference": "SO-2291"
+    },
+    {
+      "id": "MV-20260617-0173",
+      "sku": "ROPE-16",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 480,
+      "at": "2026-06-17T14:04:00+12:00",
+      "reference": "SO-2362"
+    },
+    {
+      "id": "MV-20260617-0171",
+      "sku": "PADLK-40",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1580,
+      "at": "2026-06-17T15:45:00+12:00",
+      "reference": "SO-2357"
+    },
+    {
+      "id": "MV-20260619-0178",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1850,
+      "at": "2026-06-19T07:51:00+12:00",
+      "reference": "SO-2220"
+    },
+    {
+      "id": "MV-20260619-0174",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1690,
+      "at": "2026-06-19T10:52:00+12:00",
+      "reference": "SO-2310"
+    },
+    {
+      "id": "MV-20260619-0177",
+      "sku": "BLADE-SAW",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 640,
+      "at": "2026-06-19T14:16:00+12:00",
+      "reference": "SO-2335"
+    },
+    {
+      "id": "MV-20260619-0175",
+      "sku": "BLADE-SAW",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 640,
+      "at": "2026-06-19T14:53:00+12:00",
+      "reference": "SO-2216"
+    },
+    {
+      "id": "MV-20260619-0176",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1850,
+      "at": "2026-06-19T16:40:00+12:00",
+      "reference": "SO-2347"
+    },
+    {
+      "id": "MV-20260621-0179",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -77,
+      "unitCost": 18,
+      "at": "2026-06-21T08:46:00+12:00",
+      "reference": "SO-2160"
+    },
+    {
+      "id": "MV-20260621-0182",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -50,
+      "unitCost": 42,
+      "at": "2026-06-21T09:09:00+12:00",
+      "reference": "SO-2116"
+    },
+    {
+      "id": "MV-20260621-0180",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 380,
+      "at": "2026-06-21T09:43:00+12:00",
+      "reference": "SO-2111"
+    },
+    {
+      "id": "MV-20260621-0183",
+      "sku": "WASH-M8",
+      "kind": "receipt",
+      "quantity": 900,
+      "unitCost": 6,
+      "at": "2026-06-21T09:46:00+12:00",
+      "reference": "PO-1010"
+    },
+    {
+      "id": "MV-20260621-0181",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 980,
+      "at": "2026-06-21T14:30:00+12:00",
+      "reference": "SO-2023"
+    },
+    {
+      "id": "MV-20260623-0186",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -84,
+      "unitCost": 42,
+      "at": "2026-06-23T08:16:00+12:00",
+      "reference": "SO-2309"
+    },
+    {
+      "id": "MV-20260623-0187",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -257,
+      "unitCost": 11,
+      "at": "2026-06-23T11:10:00+12:00",
+      "reference": "SO-2075"
+    },
+    {
+      "id": "MV-20260623-0184",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-06-23T11:45:00+12:00",
+      "reference": "SO-2091"
+    },
+    {
+      "id": "MV-20260623-0185",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 78,
+      "at": "2026-06-23T16:46:00+12:00",
+      "reference": "SO-2326"
+    },
+    {
+      "id": "MV-20260625-0192",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 980,
+      "at": "2026-06-25T07:12:00+12:00",
+      "reference": "SO-2229"
+    },
+    {
+      "id": "MV-20260625-0188",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 1690,
+      "at": "2026-06-25T07:45:00+12:00",
+      "reference": "SO-2165"
+    },
+    {
+      "id": "MV-20260625-0190",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -76,
+      "unitCost": 11,
+      "at": "2026-06-25T08:03:00+12:00",
+      "reference": "SO-2382"
+    },
+    {
+      "id": "MV-20260625-0189",
+      "sku": "HELM-WHT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 3400,
+      "at": "2026-06-25T08:50:00+12:00",
+      "reference": "SO-2249"
+    },
+    {
+      "id": "MV-20260625-0191",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -116,
+      "unitCost": 18,
+      "at": "2026-06-25T13:30:00+12:00",
+      "reference": "SO-2230"
+    },
+    {
+      "id": "MV-20260627-0196",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -61,
+      "unitCost": 18,
+      "at": "2026-06-27T12:08:00+12:00",
+      "reference": "SO-2213"
+    },
+    {
+      "id": "MV-20260627-0195",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 980,
+      "at": "2026-06-27T15:02:00+12:00",
+      "reference": "SO-2061"
+    },
+    {
+      "id": "MV-20260627-0193",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 890,
+      "at": "2026-06-27T15:38:00+12:00",
+      "reference": "SO-2011"
+    },
+    {
+      "id": "MV-20260627-0194",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 1240,
+      "at": "2026-06-27T16:47:00+12:00",
+      "reference": "SO-2286"
+    },
+    {
+      "id": "MV-20260707-0197",
+      "sku": "DRILL-6",
+      "kind": "pick",
+      "quantity": -7,
+      "unitCost": 380,
+      "at": "2026-07-07T08:38:00+12:00",
+      "reference": "SO-2186"
+    },
+    {
+      "id": "MV-20260707-0199",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -97,
+      "unitCost": 42,
+      "at": "2026-07-07T08:40:00+12:00",
+      "reference": "SO-2216"
+    },
+    {
+      "id": "MV-20260707-0198",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -134,
+      "unitCost": 18,
+      "at": "2026-07-07T16:45:00+12:00",
+      "reference": "SO-2264"
+    },
+    {
+      "id": "MV-20260709-0203",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -10,
+      "unitCost": 310,
+      "at": "2026-07-09T07:37:00+12:00",
+      "reference": "SO-2173"
+    },
+    {
+      "id": "MV-20260709-0201",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1690,
+      "at": "2026-07-09T11:50:00+12:00",
+      "reference": "SO-2150"
+    },
+    {
+      "id": "MV-20260709-0200",
+      "sku": "WASH-M8",
+      "kind": "pick",
+      "quantity": -208,
+      "unitCost": 6,
+      "at": "2026-07-09T12:21:00+12:00",
+      "reference": "SO-2230"
+    },
+    {
+      "id": "MV-20260709-0202",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 890,
+      "at": "2026-07-09T14:16:00+12:00",
+      "reference": "SO-2170"
+    },
+    {
+      "id": "MV-20260711-0206",
+      "sku": "VEST-HV",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1200,
+      "at": "2026-07-11T07:29:00+12:00",
+      "reference": "SO-2001"
+    },
+    {
+      "id": "MV-20260711-0207",
+      "sku": "WASH-M8",
+      "kind": "receipt",
+      "quantity": 900,
+      "unitCost": 6,
+      "at": "2026-07-11T10:27:00+12:00",
+      "reference": "PO-1061"
+    },
+    {
+      "id": "MV-20260711-0204",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -13,
+      "unitCost": 78,
+      "at": "2026-07-11T12:50:00+12:00",
+      "reference": "SO-2197"
+    },
+    {
+      "id": "MV-20260711-0205",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -21,
+      "unitCost": 42,
+      "at": "2026-07-11T13:01:00+12:00",
+      "reference": "SO-2086"
+    },
+    {
+      "id": "MV-20260713-0209",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 5200,
+      "at": "2026-07-13T12:03:00+12:00",
+      "reference": "SO-2387"
+    },
+    {
+      "id": "MV-20260713-0208",
+      "sku": "PAINT-PRIM",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 5200,
+      "at": "2026-07-13T15:33:00+12:00",
+      "reference": "SO-2350"
+    },
+    {
+      "id": "MV-20260713-0211",
+      "sku": "HELM-WHT",
+      "kind": "return",
+      "quantity": 2,
+      "unitCost": 3400,
+      "at": "2026-07-13T15:44:00+12:00",
+      "reference": "SO-2297",
+      "note": "customer return, unopened"
+    },
+    {
+      "id": "MV-20260713-0210",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1850,
+      "at": "2026-07-13T15:57:00+12:00",
+      "reference": "SO-2271"
+    },
+    {
+      "id": "MV-20260715-0213",
+      "sku": "SOLV-DEG",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 2600,
+      "at": "2026-07-15T12:20:00+12:00",
+      "reference": "SO-2288"
+    },
+    {
+      "id": "MV-20260715-0214",
+      "sku": "VEST-HV",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1200,
+      "at": "2026-07-15T15:26:00+12:00",
+      "reference": "SO-2209"
+    },
+    {
+      "id": "MV-20260715-0212",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1240,
+      "at": "2026-07-15T16:17:00+12:00",
+      "reference": "SO-2065"
+    },
+    {
+      "id": "MV-20260715-0216",
+      "sku": "HELM-WHT",
+      "kind": "return",
+      "quantity": 1,
+      "unitCost": 3400,
+      "at": "2026-07-15T16:41:00+12:00",
+      "reference": "SO-2264",
+      "note": "customer return, unopened"
+    },
+    {
+      "id": "MV-20260715-0215",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 980,
+      "at": "2026-07-15T16:45:00+12:00",
+      "reference": "SO-2056"
+    },
+    {
+      "id": "MV-20260717-0218",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 980,
+      "at": "2026-07-17T11:00:00+12:00",
+      "reference": "SO-2066"
+    },
+    {
+      "id": "MV-20260717-0219",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -1,
+      "unitCost": 460,
+      "at": "2026-07-17T12:45:00+12:00",
+      "reference": "SO-2142"
+    },
+    {
+      "id": "MV-20260717-0217",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 340,
+      "at": "2026-07-17T14:33:00+12:00",
+      "reference": "SO-2340"
+    },
+    {
+      "id": "MV-20260717-0220",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -140,
+      "unitCost": 18,
+      "at": "2026-07-17T14:43:00+12:00",
+      "reference": "SO-2176"
+    },
+    {
+      "id": "MV-20260717-0221",
+      "sku": "TAPE-DUCT",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 890,
+      "at": "2026-07-17T16:08:00+12:00",
+      "reference": "SO-2153"
+    },
+    {
+      "id": "MV-20260719-0223",
+      "sku": "ROPE-12",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 315,
+      "at": "2026-07-19T07:29:00+12:00",
+      "reference": "SO-2385"
+    },
+    {
+      "id": "MV-20260719-0222",
+      "sku": "TAPE-MASK",
+      "kind": "pick",
+      "quantity": -9,
+      "unitCost": 310,
+      "at": "2026-07-19T10:25:00+12:00",
+      "reference": "SO-2156"
+    },
+    {
+      "id": "MV-20260721-0228",
+      "sku": "GLOVE-L",
+      "kind": "pick",
+      "quantity": -5,
+      "unitCost": 1850,
+      "at": "2026-07-21T07:49:00+12:00",
+      "reference": "SO-2118"
+    },
+    {
+      "id": "MV-20260721-0227",
+      "sku": "DRILL-8",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 460,
+      "at": "2026-07-21T08:47:00+12:00",
+      "reference": "SO-2218"
+    },
+    {
+      "id": "MV-20260721-0225",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -8,
+      "unitCost": 340,
+      "at": "2026-07-21T09:47:00+12:00",
+      "reference": "SO-2349"
+    },
+    {
+      "id": "MV-20260721-0224",
+      "sku": "GREASE-EP",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 980,
+      "at": "2026-07-21T11:58:00+12:00",
+      "reference": "SO-2156"
+    },
+    {
+      "id": "MV-20260721-0226",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -103,
+      "unitCost": 11,
+      "at": "2026-07-21T15:13:00+12:00",
+      "reference": "SO-2311"
+    },
+    {
+      "id": "MV-20260723-0232",
+      "sku": "STRAP-25",
+      "kind": "pick",
+      "quantity": -4,
+      "unitCost": 1690,
+      "at": "2026-07-23T08:55:00+12:00",
+      "reference": "SO-2125"
+    },
+    {
+      "id": "MV-20260723-0231",
+      "sku": "THIMB-12",
+      "kind": "pick",
+      "quantity": -6,
+      "unitCost": 340,
+      "at": "2026-07-23T11:02:00+12:00",
+      "reference": "SO-2012"
+    },
+    {
+      "id": "MV-20260723-0230",
+      "sku": "SHACK-8",
+      "kind": "pick",
+      "quantity": -3,
+      "unitCost": 1240,
+      "at": "2026-07-23T11:51:00+12:00",
+      "reference": "SO-2157"
+    },
+    {
+      "id": "MV-20260723-0229",
+      "sku": "NUT-M8",
+      "kind": "pick",
+      "quantity": -131,
+      "unitCost": 18,
+      "at": "2026-07-23T15:07:00+12:00",
+      "reference": "SO-2389"
+    },
+    {
+      "id": "MV-20260725-0235",
+      "sku": "BOLT-M10",
+      "kind": "receipt",
+      "quantity": 500,
+      "unitCost": 87,
+      "at": "2026-07-25T11:51:00+12:00",
+      "reference": "PO-1085"
+    },
+    {
+      "id": "MV-20260725-0233",
+      "sku": "SCREW-4X40",
+      "kind": "pick",
+      "quantity": -160,
+      "unitCost": 11,
+      "at": "2026-07-25T15:19:00+12:00",
+      "reference": "SO-2014"
+    },
+    {
+      "id": "MV-20260725-0234",
+      "sku": "BOLT-M10",
+      "kind": "pick",
+      "quantity": -52,
+      "unitCost": 78,
+      "at": "2026-07-25T16:38:00+12:00",
+      "reference": "SO-2156"
+    },
+    {
+      "id": "MV-20260727-0236",
+      "sku": "OIL-CHAIN",
+      "kind": "pick",
+      "quantity": -2,
+      "unitCost": 1450,
+      "at": "2026-07-27T15:21:00+12:00",
+      "reference": "SO-2279"
+    },
+    {
+      "id": "MV-20260727-0237",
+      "sku": "BOLT-M8",
+      "kind": "pick",
+      "quantity": -99,
+      "unitCost": 42,
+      "at": "2026-07-27T16:49:00+12:00",
+      "reference": "SO-2400"
+    }
+  ],
+  "stockTakes": [
+    {
+      "id": "ST-2026-03",
+      "at": "2026-03-31T16:30:00+13:00",
+      "countedBy": "dana",
+      "lines": [
+        {
+          "sku": "BOLT-M8",
+          "counted": 792
+        },
+        {
+          "sku": "BOLT-M10",
+          "counted": 680
+        },
+        {
+          "sku": "NUT-M8",
+          "counted": 2720
+        },
+        {
+          "sku": "WASH-M8",
+          "counted": 5737
+        },
+        {
+          "sku": "SCREW-4X40",
+          "counted": 6000
+        },
+        {
+          "sku": "ROPE-12",
+          "counted": 87
+        },
+        {
+          "sku": "ROPE-16",
+          "counted": 198
+        },
+        {
+          "sku": "SHACK-8",
+          "counted": 84
+        },
+        {
+          "sku": "THIMB-12",
+          "counted": 150
+        },
+        {
+          "sku": "TAPE-DUCT",
+          "counted": 86
+        },
+        {
+          "sku": "TAPE-MASK",
+          "counted": 154
+        },
+        {
+          "sku": "GLOVE-L",
+          "counted": 35
+        }
+      ]
+    },
+    {
+      "id": "ST-2026-06",
+      "at": "2026-06-30T17:00:00+12:00",
+      "countedBy": "priya",
+      "lines": [
+        {
+          "sku": "BOLT-M8",
+          "counted": 226
+        },
+        {
+          "sku": "BOLT-M10",
+          "counted": 782
+        },
+        {
+          "sku": "NUT-M8",
+          "counted": 2017
+        },
+        {
+          "sku": "WASH-M8",
+          "counted": 8942
+        },
+        {
+          "sku": "SCREW-4X40",
+          "counted": 10669
+        },
+        {
+          "sku": "ROPE-12",
+          "counted": 62
+        },
+        {
+          "sku": "ROPE-16",
+          "counted": 168
+        },
+        {
+          "sku": "SHACK-8",
+          "counted": 127
+        },
+        {
+          "sku": "THIMB-12",
+          "counted": 133
+        },
+        {
+          "sku": "TAPE-DUCT",
+          "counted": 71
+        },
+        {
+          "sku": "TAPE-MASK",
+          "counted": 123
+        },
+        {
+          "sku": "GLOVE-L",
+          "counted": 15
+        },
+        {
+          "sku": "GLOVE-XL",
+          "counted": 100
+        },
+        {
+          "sku": "HELM-WHT",
+          "counted": 5
+        },
+        {
+          "sku": "VEST-HV",
+          "counted": 117
+        },
+        {
+          "sku": "OIL-CHAIN",
+          "counted": 48
+        },
+        {
+          "sku": "GREASE-EP",
+          "counted": 14
+        },
+        {
+          "sku": "SOLV-DEG",
+          "counted": 29
+        },
+        {
+          "sku": "PAINT-PRIM",
+          "counted": 21
+        },
+        {
+          "sku": "BLADE-SAW",
+          "counted": 83
+        },
+        {
+          "sku": "DRILL-6",
+          "counted": 33
+        },
+        {
+          "sku": "DRILL-8",
+          "counted": 165
+        },
+        {
+          "sku": "STRAP-25",
+          "counted": 28
+        },
+        {
+          "sku": "CHAIN-6",
+          "counted": 314
+        },
+        {
+          "sku": "PADLK-40",
+          "counted": 32
+        }
+      ]
+    }
+  ]
+}
