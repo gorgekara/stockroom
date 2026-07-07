@@ -12,7 +12,10 @@ import {
   history,
   ageing,
   toCsv,
-  } from "../reports/index.ts";
+  renderLowStock,
+  renderValuation,
+  renderVariance,
+} from "../reports/index.ts";
 import { formatMoney } from "../util/money.ts";
 import { parseArgs, flagNumber } from "./args.ts";
 
@@ -114,22 +117,20 @@ function main(argv: string[]): number {
     }
 
     case "low":
-      console.log(JSON.stringify(lowStock(store, flagNumber(flags, "page", 1)), null, 2));
+      console.log(renderLowStock(lowStock(store, flagNumber(flags, "page", 1))));
       return 0;
 
     case "value":
       console.log(
-        JSON.stringify(
+        renderValuation(
           valuation(store, typeof flags["as-of"] === "string" ? flags["as-of"] : undefined),
-          null,
-          2,
         ),
       );
       return 0;
 
     case "stocktake": {
       const result = variance(store, positional[0]);
-      console.log(JSON.stringify(result, null, 2));
+      console.log(renderVariance(result));
       return result.ok ? 0 : 1;
     }
 
