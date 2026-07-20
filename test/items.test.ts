@@ -68,3 +68,23 @@ describe("discontinue", () => {
   });
 });
 
+describe("searchItems", () => {
+  it("returns everything for an empty query", () => {
+    expect(searchItems(storeWithItems(), "  ")).toHaveLength(2);
+  });
+
+  it("matches on a substring of the name, case-insensitively", () => {
+    const found = searchItems(storeWithItems(), "POLYESTER");
+    expect(found.map((i) => i.sku)).toEqual(["ROPE-12"]);
+  });
+
+  it("matches on a tag", () => {
+    const found = searchItems(storeWithItems(), "rigging");
+    expect(found.map((i) => i.sku)).toEqual(["ROPE-12"]);
+  });
+
+  it("matches on a substring of the sku", () => {
+    const found = searchItems(storeWithItems(), "bolt");
+    expect(found.map((i) => i.sku)).toEqual(["BOLT-M8"]);
+  });
+});

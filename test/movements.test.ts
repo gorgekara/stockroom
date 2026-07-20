@@ -49,3 +49,23 @@ describe("record", () => {
   });
 });
 
+describe("pick", () => {
+  it("takes stock off the balance", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 500, ...ref });
+    pick(store, { sku: "BOLT-M8", quantity: 30, ...ref });
+    expect(store.movementsFor("BOLT-M8").reduce((s, m) => s + m.quantity, 0)).toBe(470);
+  });
+
+  it("refuses to go below zero", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 10, ...ref });
+    expect(() => pick(store, { sku: "BOLT-M8", quantity: 11, ...ref })).toThrow(/10 on hand/);
+  });
+
+  it("allows a pick that takes it to exactly zero", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 10, ...ref });
+    expect(pick(store, { sku: "BOLT-M8", quantity: 10, ...ref }).quantity).toBe(-10);
+  });
+});

@@ -35,3 +35,54 @@ describe("paginate", () => {
   });
 });
 
+describe("formatMoney", () => {
+  it("puts the cents after the point", () => {
+    expect(formatMoney(1234)).toBe("$12.34");
+  });
+
+  it("pads a single cent", () => {
+    expect(formatMoney(1205)).toBe("$12.05");
+  });
+
+  it("handles zero", () => {
+    expect(formatMoney(0)).toBe("$0.00");
+  });
+
+  it("puts the sign in front of the dollar", () => {
+    expect(formatMoney(-1234)).toBe("-$12.34");
+  });
+});
+
+describe("roundCents", () => {
+  it("rounds half away from zero", () => {
+    expect(roundCents(2.5)).toBe(3);
+    expect(roundCents(-2.5)).toBe(-3);
+  });
+});
+
+describe("dates", () => {
+  it("counts whole days between two moments", () => {
+    expect(daysBetween("2026-03-01T00:00:00Z", "2026-03-11T06:00:00Z")).toBe(10);
+  });
+
+  it("never counts backwards", () => {
+    expect(daysBetween("2026-03-11T00:00:00Z", "2026-03-01T00:00:00Z")).toBe(0);
+  });
+
+  it("treats the cutoff itself as included", () => {
+    expect(atOrBefore("2026-03-04T09:00:00+13:00", "2026-03-04T09:00:00+13:00")).toBe(true);
+  });
+
+  it("sorts oldest first", () => {
+    const sorted = [{ at: "2026-03-09T00:00:00Z" }, { at: "2026-03-04T00:00:00Z" }].sort(byTime);
+    expect(sorted[0].at).toBe("2026-03-04T00:00:00Z");
+  });
+
+  it("gives the day a local timestamp falls on", () => {
+    expect(dayKey("2026-03-04T09:12:00+13:00")).toBe("2026-03-04");
+  });
+
+  it("gives the day for a late-evening local timestamp", () => {
+    expect(dayKey("2026-03-04T23:40:00+13:00")).toBe("2026-03-04");
+  });
+});
