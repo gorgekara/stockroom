@@ -277,13 +277,14 @@ function escapeCell(value: unknown): string {
   return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
 }
 
-export function toCsv(rows: Record<string, unknown>[]): string {
+export function toCsv<T extends object>(rows: T[]): string {
   if (rows.length === 0) return "";
   const headers = Object.keys(rows[0]);
   const lines = [headers.join(",")];
 
   for (const row of rows) {
-    lines.push(headers.map((h) => escapeCell(row[h])).join(","));
+    const cells = row as Record<string, unknown>;
+    lines.push(headers.map((h) => escapeCell(cells[h])).join(","));
   }
 
   return lines.join("\n") + "\n";
