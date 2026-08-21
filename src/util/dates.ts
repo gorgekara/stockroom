@@ -22,20 +22,6 @@ export function dayKey(iso: string): string {
   ].join("-");
 }
 
-/** Midnight at the start of the given local day. */
-export function startOfDay(iso: string): Date {
-  const d = new Date(iso);
-  d.setHours(0, 0, 0, 0);
-  return d;
-}
-
-/** One millisecond before midnight at the end of the given local day. */
-export function endOfDay(iso: string): Date {
-  const d = new Date(iso);
-  d.setHours(23, 59, 59, 999);
-  return d;
-}
-
 /** Is `iso` on or before the moment `cutoff`? */
 export function atOrBefore(iso: string, cutoff: string): boolean {
   return new Date(iso).getTime() <= new Date(cutoff).getTime();
