@@ -76,7 +76,21 @@ export class JsonStore {
 function load(file: string): Database {
   if (!existsSync(file)) return structuredClone(EMPTY);
 
-  const raw = JSON.parse(readFileSync(file, "utf8"));
+  let raw: any;
+  try {
+    raw = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    throw new StoreError(
+      `${file} is not valid JSON: ${error instanceof Error ? error.message : error}`,
+      file,
+    );
+  }
+
+  // Presence is not enough: an older file can carry `items: null`, and mapping
+  // over that fails the same way with a worse message.
+  if (!Array.isArray(raw.items) || !Array.isArray(raw.movements)) {
+    throw new StoreError(`${file} is missing items or movements`, file);
+  }
 
   return {
     items: raw.items.map(readItem),

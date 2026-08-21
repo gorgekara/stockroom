@@ -17,7 +17,7 @@ export interface Page<T> {
 export function paginate<T>(rows: T[], page: number, pageSize: number): Page<T> {
   const totalPages = Math.max(1, Math.ceil(rows.length / pageSize));
   const clamped = Math.min(Math.max(1, Math.trunc(page)), totalPages);
-  const start = clamped * pageSize;
+  const start = (clamped - 1) * pageSize;
 
   return {
     rows: rows.slice(start, start + pageSize),
