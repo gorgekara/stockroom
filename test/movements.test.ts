@@ -69,3 +69,24 @@ describe("pick", () => {
     expect(pick(store, { sku: "BOLT-M8", quantity: 10, ...ref }).quantity).toBe(-10);
   });
 });
+
+describe("adjustments", () => {
+  it("carries the sign the caller gave it", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 100, ...ref });
+    const off = record(store, { sku: "BOLT-M8", kind: "adjustment", quantity: -10, ...ref });
+    expect(off.quantity).toBe(-10);
+  });
+
+  it("refuses a quantity of zero", () => {
+    const store = storeWithItems();
+    expect(() => record(store, { sku: "BOLT-M8", kind: "adjustment", quantity: 0, ...ref }))
+      .toThrow(/must not be zero/);
+  });
+
+  it("still refuses a negative pick", () => {
+    const store = storeWithItems();
+    expect(() => record(store, { sku: "BOLT-M8", kind: "pick", quantity: -5, ...ref }))
+      .toThrow(/greater than zero/);
+  });
+});

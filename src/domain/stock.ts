@@ -8,7 +8,7 @@
  * reconciliation possible at all.
  */
 
-import type { Movement } from "../types.ts";
+import type { Movement, MovementKind } from "../types.ts";
 import type { JsonStore } from "../store/json-store.ts";
 import { atOrBefore, byTime } from "../util/dates.ts";
 import { roundCents } from "../util/money.ts";
@@ -28,19 +28,28 @@ export function onHand(store: JsonStore, sku: string, asOf?: string): number {
     .reduce((sum, m) => sum + m.quantity, 0);
 }
 
+/** Only a receipt is a purchase. Everything else moves stock you already own. */
+const PURCHASE: MovementKind[] = ["receipt"];
+
 /**
  * Weighted average cost.
  *
- * Receipts move the average. Picks consume at the average and leave it where it
- * is, which is the whole point of the method: what you paid for the units still
- * on the shelf does not change because some of them left.
+ * Receipts move the average. Everything else consumes or returns at the
+ * average and leaves it where it is, which is the whole point of the method:
+ * what you paid for the units still on the shelf does not change because some
+ * of them left, came back, or were written off.
+ *
+ * BRANCHES ON `kind`, NOT ON THE SIGN. It used to test `quantity > 0`, which
+ * made a return a purchase at today's list price and a positive adjustment the
+ * same. Returning stock after a price rise then raised the value of the
+ * inventory by money nobody had spent. See test/valuation-returns.test.ts.
  */
 export function averageCost(movements: Movement[]): number {
   let units = 0;
   let value = 0;
 
   for (const movement of [...movements].sort(byTime)) {
-    if (movement.quantity > 0) {
+    if (PURCHASE.includes(movement.kind)) {
       units += movement.quantity;
       value += movement.quantity * movement.unitCost;
     } else {

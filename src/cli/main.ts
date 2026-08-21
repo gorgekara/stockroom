@@ -26,6 +26,7 @@ const USAGE = `stockroom - inventory for a small warehouse
   stockroom discontinue <sku>          stop reordering an item
   stockroom receive <sku> <qty>        record a receipt (--ref --cost)
   stockroom pick <sku> <qty>           record a pick (--ref)
+  stockroom writeoff <sku> <qty>       write stock off (--reason)
   stockroom onhand <sku>               balance for one sku
   stockroom levels                     balance for everything
   stockroom low                        below reorder level (--page)
@@ -99,6 +100,31 @@ function main(argv: string[]): number {
       });
       store.save();
       console.log(`${movement.id}: picked ${-movement.quantity} of ${movement.sku}.`);
+      return 0;
+    }
+
+    case "writeoff": {
+      const quantity = Number(positional[1]);
+      if (!Number.isFinite(quantity) || quantity <= 0) {
+        console.error("quantity: write off a positive number of units");
+        return 2;
+      }
+      /*
+       * Negated here, not by the caller. `writeoff BOLT-M8 5` reads the way a
+       * person says it, and the ledger is the only place the sign belongs.
+       */
+      const movement = record(store, {
+        sku: positional[0],
+        kind: "adjustment",
+        quantity: -quantity,
+        reference: String(flags.ref ?? "writeoff"),
+        note: typeof flags.reason === "string" ? flags.reason : undefined,
+      });
+      store.save();
+      console.log(
+        `${movement.id}: wrote off ${-movement.quantity} of ${movement.sku}` +
+          (movement.note ? ` (${movement.note})` : ""),
+      );
       return 0;
     }
 

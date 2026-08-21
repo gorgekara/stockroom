@@ -100,3 +100,23 @@ describe("belowReorder", () => {
     expect(belowReorder(store).map((l) => l.sku)).toEqual(["ROPE-12", "BOLT-M8"]);
   });
 });
+
+describe("writing stock off", () => {
+  it("reduces the units and leaves the average cost alone", () => {
+    const store = storeWithItems();
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 100, unitCost: 300, at: at("3-04"), reference: "PO-1" });
+    record(store, { sku: "BOLT-M8", kind: "adjustment", quantity: -10, at: at("3-20"), reference: "damaged" });
+
+    expect(onHand(store, "BOLT-M8")).toBe(90);
+    expect(averageCost(store.movementsFor("BOLT-M8"))).toBe(300);
+  });
+
+  it("does not raise the valuation when the list cost has moved", () => {
+    const store = storeWithItems();
+    store.item("BOLT-M8")!.unitCost = 450;
+    record(store, { sku: "BOLT-M8", kind: "receipt", quantity: 100, unitCost: 300, at: at("3-04"), reference: "PO-1" });
+    record(store, { sku: "BOLT-M8", kind: "adjustment", quantity: -10, at: at("3-20"), reference: "damaged" });
+
+    expect(averageCost(store.movementsFor("BOLT-M8"))).toBe(300);
+  });
+});

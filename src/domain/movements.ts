@@ -5,7 +5,11 @@ import { ValidationError } from "./items.ts";
 export interface NewMovement {
   sku: string;
   kind: MovementKind;
-  /** Always positive. The sign is this module's business, not the caller's. */
+  /**
+   * Positive for every kind except `adjustment`, where the caller supplies the
+   * sign because only the caller knows which way the correction goes. A
+   * write-off is negative; a found-on-the-shelf correction is positive.
+   */
   quantity: number;
   unitCost?: number;
   at?: string;
@@ -13,8 +17,12 @@ export interface NewMovement {
   note?: string;
 }
 
-/** Picks leave the warehouse. Everything else comes in. */
+/**
+ * Picks leave the warehouse. Receipts and returns come in. An adjustment goes
+ * whichever way the caller said, which is why it is in neither list.
+ */
 const NEGATIVE: MovementKind[] = ["pick"];
+const SIGNED: MovementKind[] = ["adjustment"];
 
 let counter = 0;
 
@@ -32,7 +40,17 @@ export function record(store: JsonStore, input: NewMovement): Movement {
   const item = store.item(input.sku);
   if (!item) throw new ValidationError(`no such sku: ${input.sku}`, "sku");
 
-  if (!Number.isFinite(input.quantity) || input.quantity <= 0) {
+  /*
+   * Two rules rather than one, because an adjustment is the only kind whose
+   * direction the caller decides. Everything else keeps the check it always
+   * had, message included: a pick of zero or less is still an error and still
+   * says so the same way.
+   */
+  if (SIGNED.includes(input.kind)) {
+    if (!Number.isFinite(input.quantity) || input.quantity === 0) {
+      throw new ValidationError("adjustment quantity must not be zero", "quantity");
+    }
+  } else if (!Number.isFinite(input.quantity) || input.quantity <= 0) {
     throw new ValidationError("quantity must be greater than zero", "quantity");
   }
 
