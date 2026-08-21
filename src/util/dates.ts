@@ -6,9 +6,20 @@
  * the reports have to agree about which day each one landed on.
  */
 
-/** The day a timestamp falls on, as "YYYY-MM-DD". */
+/**
+ * The day a timestamp falls on, locally, as "YYYY-MM-DD".
+ *
+ * Built from the local date parts rather than sliced off toISOString(), which
+ * formats in UTC. Nine in the morning in Auckland is the previous evening in
+ * UTC, and a stock take at 16:30 on the 31st was landing on the 30th.
+ */
 export function dayKey(iso: string): string {
-  return new Date(iso).toISOString().slice(0, 10);
+  const d = new Date(iso);
+  return [
+    d.getFullYear(),
+    String(d.getMonth() + 1).padStart(2, "0"),
+    String(d.getDate()).padStart(2, "0"),
+  ].join("-");
 }
 
 /** Midnight at the start of the given local day. */
